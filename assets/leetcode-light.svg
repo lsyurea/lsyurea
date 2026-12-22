@@ -17,7 +17,7 @@
 <rect x="148" y="121" width="204" height="6" rx="3" fill="#d1d9e0"/>
 <rect x="148" y="121" width="59.3" height="6" rx="3" fill="#9a6700"/>
 <text x="148" y="148" fill="#1f2328" font-size="13" font-weight="500">Hard</text>
-<text x="352" y="148" fill="#59636e" font-size="12" text-anchor="end"><tspan fill="#1f2328" font-weight="600">125</tspan> / 1,003</text>
+<text x="352" y="148" fill="#59636e" font-size="12" text-anchor="end"><tspan fill="#1f2328" font-weight="600">125</tspan> / 1,004</text>
 <rect x="148" y="157" width="204" height="6" rx="3" fill="#d1d9e0"/>
 <rect x="148" y="157" width="25.4" height="6" rx="3" fill="#d1242f"/>
 </svg>
